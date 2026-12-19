@@ -1,4 +1,8 @@
-# R25 Regulations Bot
+# Bot-A-Thon
+
+a bot creation and testing
+
+## R25 Regulations Bot
 
 A command-line assistant that answers questions using the R25 Regulations PDF.
 Answers cite the source page(s) from the PDF.
